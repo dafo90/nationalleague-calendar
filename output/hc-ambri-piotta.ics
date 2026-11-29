@@ -252,13 +252,13 @@ DESCRIPTION:National League\n\nHome: HC Ambrì-Piotta\nAway: EHC Kloten\nS
 LOCATION:Gottardo Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Genève-Servette HC - HC Ambrì-Piotta
+SUMMARY:Genève-Servette HC - HC Ambrì-Piotta (1-5)
 DTSTART;TZID=Europe/Zurich:20261128T194500
 DTEND;TZID=Europe/Zurich:20261128T214500
-DTSTAMP:20260725T115340Z
+DTSTAMP:20261129T082306Z
 UID:20271105000178-gshc-hcap@nationalleague.ch
 DESCRIPTION:National League\n\nHome: Genève-Servette HC\nAway: HC Ambrì-
- Piotta
+ Piotta\nScore: 1-5
 LOCATION:Les Vernets
 END:VEVENT
 BEGIN:VEVENT

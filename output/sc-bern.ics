@@ -232,13 +232,13 @@ DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: SC Bern\nScore: 4-
 LOCATION:Vaudoise Aréna
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SC Bern - SC Rapperswil-Jona Lakers
+SUMMARY:SC Bern - SC Rapperswil-Jona Lakers (4-1)
 DTSTART;TZID=Europe/Zurich:20261128T194500
 DTEND;TZID=Europe/Zurich:20261128T214500
-DTSTAMP:20260725T115340Z
+DTSTAMP:20261129T082306Z
 UID:20271105000176-scb-scrj@nationalleague.ch
 DESCRIPTION:National League\n\nHome: SC Bern\nAway: SC Rapperswil-Jona Lak
- ers
+ ers\nScore: 4-1
 LOCATION:PostFinance Arena
 END:VEVENT
 BEGIN:VEVENT

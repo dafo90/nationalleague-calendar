@@ -249,12 +249,13 @@ DESCRIPTION:National League\n\nHome: HC Ambrì-Piotta\nAway: EHC Kloten\nS
 LOCATION:Gottardo Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EHC Kloten - SCL Tigers
+SUMMARY:EHC Kloten - SCL Tigers (4-2)
 DTSTART;TZID=Europe/Zurich:20261128T194500
 DTEND;TZID=Europe/Zurich:20261128T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261129T082306Z
 UID:20271105000179-ehck-scl@nationalleague.ch
-DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: SCL Tigers
+DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: SCL Tigers\nScore: 
+ 4-2
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT
