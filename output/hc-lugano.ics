@@ -249,12 +249,12 @@ DESCRIPTION:National League\n\nHome: HC Lugano\nAway: Fribourg-Gottéron\n
 LOCATION:Cornèr Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HC Davos - HC Lugano
+SUMMARY:HC Davos - HC Lugano (0-2)
 DTSTART;TZID=Europe/Zurich:20261129T154500
 DTEND;TZID=Europe/Zurich:20261129T174500
-DTSTAMP:20260804T192911Z
+DTSTAMP:20261130T093347Z
 UID:20271105000171-hcd-hcl@nationalleague.ch
-DESCRIPTION:National League\n\nHome: HC Davos\nAway: HC Lugano
+DESCRIPTION:National League\n\nHome: HC Davos\nAway: HC Lugano\nScore: 0-2
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
