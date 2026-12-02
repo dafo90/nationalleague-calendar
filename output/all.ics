@@ -1750,12 +1750,13 @@ DESCRIPTION:National League\n\nHome: EV Zug\nAway: HC Ambrì-Piotta\nScore
 LOCATION:OYM hall
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lausanne HC - SCL Tigers
+SUMMARY:Lausanne HC - SCL Tigers (2-1)
 DTSTART;TZID=Europe/Zurich:20261202T194500
 DTEND;TZID=Europe/Zurich:20261202T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261202T222855Z
 UID:20271105000300-lhc-scl@nationalleague.ch
-DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: SCL Tigers
+DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: SCL Tigers\nScore:
+  2-1
 LOCATION:Vaudoise Aréna
 END:VEVENT
 BEGIN:VEVENT
