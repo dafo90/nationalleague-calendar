@@ -1769,40 +1769,43 @@ DESCRIPTION:National League\n\nHome: EV Zug\nAway: HC Ajoie\nScore: 2-3 OT
 LOCATION:OYM hall
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Genève-Servette HC - HC Lugano
+SUMMARY:Genève-Servette HC - HC Lugano (1-4)
 DTSTART;TZID=Europe/Zurich:20261204T194500
 DTEND;TZID=Europe/Zurich:20261204T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261205T085121Z
 UID:20271105000185-gshc-hcl@nationalleague.ch
 DESCRIPTION:National League\n\nHome: Genève-Servette HC\nAway: HC Lugano
+ \nScore: 1-4
 LOCATION:Les Vernets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EHC Kloten - Lausanne HC
+SUMMARY:EHC Kloten - Lausanne HC (1-2 SO)
 DTSTART;TZID=Europe/Zurich:20261204T194500
 DTEND;TZID=Europe/Zurich:20261204T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261205T085121Z
 UID:20271105000186-ehck-lhc@nationalleague.ch
-DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: Lausanne HC
+DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: Lausanne HC\nScore:
+  1-2 SO
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SC Rapperswil-Jona Lakers - EHC Biel-Bienne
+SUMMARY:SC Rapperswil-Jona Lakers - EHC Biel-Bienne (4-1)
 DTSTART;TZID=Europe/Zurich:20261204T194500
 DTEND;TZID=Europe/Zurich:20261204T214500
-DTSTAMP:20260725T115340Z
+DTSTAMP:20261205T085121Z
 UID:20271105000187-scrj-ehcb@nationalleague.ch
 DESCRIPTION:National League\n\nHome: SC Rapperswil-Jona Lakers\nAway: EHC 
- Biel-Bienne
+ Biel-Bienne\nScore: 4-1
 LOCATION:St.Galler Kantonalbank Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SCL Tigers - SC Bern
+SUMMARY:SCL Tigers - SC Bern (2-3 OT)
 DTSTART;TZID=Europe/Zurich:20261204T194500
 DTEND;TZID=Europe/Zurich:20261204T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261205T085121Z
 UID:20271105000188-scl-scb@nationalleague.ch
-DESCRIPTION:National League\n\nHome: SCL Tigers\nAway: SC Bern
+DESCRIPTION:National League\n\nHome: SCL Tigers\nAway: SC Bern\nScore: 2-3
+  OT
 LOCATION:emmental versicherung arena
 END:VEVENT
 BEGIN:VEVENT

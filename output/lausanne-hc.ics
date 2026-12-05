@@ -271,12 +271,13 @@ DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: SCL Tigers\nScore:
 LOCATION:Vaudoise Aréna
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EHC Kloten - Lausanne HC
+SUMMARY:EHC Kloten - Lausanne HC (1-2 SO)
 DTSTART;TZID=Europe/Zurich:20261204T194500
 DTEND;TZID=Europe/Zurich:20261204T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261205T085121Z
 UID:20271105000186-ehck-lhc@nationalleague.ch
-DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: Lausanne HC
+DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: Lausanne HC\nScore:
+  1-2 SO
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT

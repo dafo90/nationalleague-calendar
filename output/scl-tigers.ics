@@ -269,12 +269,13 @@ DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: SCL Tigers\nScore:
 LOCATION:Vaudoise Aréna
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SCL Tigers - SC Bern
+SUMMARY:SCL Tigers - SC Bern (2-3 OT)
 DTSTART;TZID=Europe/Zurich:20261204T194500
 DTEND;TZID=Europe/Zurich:20261204T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261205T085121Z
 UID:20271105000188-scl-scb@nationalleague.ch
-DESCRIPTION:National League\n\nHome: SCL Tigers\nAway: SC Bern
+DESCRIPTION:National League\n\nHome: SCL Tigers\nAway: SC Bern\nScore: 2-3
+  OT
 LOCATION:emmental versicherung arena
 END:VEVENT
 BEGIN:VEVENT
