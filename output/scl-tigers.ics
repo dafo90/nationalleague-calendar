@@ -279,12 +279,13 @@ DESCRIPTION:National League\n\nHome: SCL Tigers\nAway: SC Bern\nScore: 2-3
 LOCATION:emmental versicherung arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ZSC Lions - SCL Tigers
+SUMMARY:ZSC Lions - SCL Tigers (1-5)
 DTSTART;TZID=Europe/Zurich:20261205T194500
 DTEND;TZID=Europe/Zurich:20261205T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261206T083717Z
 UID:20271105000196-zsc-scl@nationalleague.ch
-DESCRIPTION:National League\n\nHome: ZSC Lions\nAway: SCL Tigers
+DESCRIPTION:National League\n\nHome: ZSC Lions\nAway: SCL Tigers\nScore: 1
+ -5
 LOCATION:Swiss Life Arena
 END:VEVENT
 BEGIN:VEVENT

@@ -243,12 +243,12 @@ DESCRIPTION:National League\n\nHome: HC Davos\nAway: HC Lugano\nScore: 0-2
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SC Bern - HC Davos
+SUMMARY:SC Bern - HC Davos (4-3)
 DTSTART;TZID=Europe/Zurich:20261205T194500
 DTEND;TZID=Europe/Zurich:20261205T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261206T083717Z
 UID:20271105000192-scb-hcd@nationalleague.ch
-DESCRIPTION:National League\n\nHome: SC Bern\nAway: HC Davos
+DESCRIPTION:National League\n\nHome: SC Bern\nAway: HC Davos\nScore: 4-3
 LOCATION:PostFinance Arena
 END:VEVENT
 BEGIN:VEVENT

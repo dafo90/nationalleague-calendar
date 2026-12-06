@@ -281,12 +281,13 @@ DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: Lausanne HC\nScore:
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lausanne HC - EV Zug
+SUMMARY:Lausanne HC - EV Zug (3-4 OT)
 DTSTART;TZID=Europe/Zurich:20261205T194500
 DTEND;TZID=Europe/Zurich:20261205T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261206T083717Z
 UID:20271105000194-lhc-evz@nationalleague.ch
-DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: EV Zug
+DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: EV Zug\nScore: 3-4
+  OT
 LOCATION:Vaudoise Aréna
 END:VEVENT
 BEGIN:VEVENT
