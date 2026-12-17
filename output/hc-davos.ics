@@ -261,12 +261,13 @@ DESCRIPTION:National League\n\nHome: HC Davos\nAway: ZSC Lions\nScore: 4-3
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HC Davos - SCL Tigers
+SUMMARY:HC Davos - SCL Tigers (1-7)
 DTSTART;TZID=Europe/Zurich:20261216T194500
 DTEND;TZID=Europe/Zurich:20261216T214500
-DTSTAMP:20260808T025519Z
+DTSTAMP:20261217T065614Z
 UID:20271105000199-hcd-scl@nationalleague.ch
-DESCRIPTION:National League\n\nHome: HC Davos\nAway: SCL Tigers
+DESCRIPTION:National League\n\nHome: HC Davos\nAway: SCL Tigers\nScore: 1-
+ 7
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT

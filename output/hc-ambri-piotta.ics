@@ -292,12 +292,13 @@ DESCRIPTION:National League\n\nHome: Fribourg-Gottéron\nAway: HC Ambrì-P
 LOCATION:BCF Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HC Ambrì-Piotta - HC Ajoie
+SUMMARY:HC Ambrì-Piotta - HC Ajoie (3-4 SO)
 DTSTART;TZID=Europe/Zurich:20261216T194500
 DTEND;TZID=Europe/Zurich:20261216T214500
-DTSTAMP:20260725T115340Z
+DTSTAMP:20261217T065614Z
 UID:20271105000197-hcap-hca@nationalleague.ch
-DESCRIPTION:National League\n\nHome: HC Ambrì-Piotta\nAway: HC Ajoie
+DESCRIPTION:National League\n\nHome: HC Ambrì-Piotta\nAway: HC Ajoie\nSco
+ re: 3-4 SO
 LOCATION:Gottardo Arena
 END:VEVENT
 BEGIN:VEVENT

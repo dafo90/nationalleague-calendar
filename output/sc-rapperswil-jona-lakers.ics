@@ -283,13 +283,13 @@ DESCRIPTION:National League\n\nHome: HC Ambrì-Piotta\nAway: SC Rapperswil
 LOCATION:Gottardo Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EHC Kloten - SC Rapperswil-Jona Lakers
+SUMMARY:EHC Kloten - SC Rapperswil-Jona Lakers (3-2 OT)
 DTSTART;TZID=Europe/Zurich:20261216T194500
 DTEND;TZID=Europe/Zurich:20261216T214500
-DTSTAMP:20260725T115340Z
+DTSTAMP:20261217T065614Z
 UID:20271105000201-ehck-scrj@nationalleague.ch
 DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: SC Rapperswil-Jona 
- Lakers
+ Lakers\nScore: 3-2 OT
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT

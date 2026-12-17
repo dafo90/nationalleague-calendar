@@ -238,12 +238,13 @@ DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: EV Zug\nScore: 3-4
 LOCATION:Vaudoise Aréna
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EV Zug - EHC Biel-Bienne
+SUMMARY:EV Zug - EHC Biel-Bienne (5-2)
 DTSTART;TZID=Europe/Zurich:20261216T194500
 DTEND;TZID=Europe/Zurich:20261216T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261217T065614Z
 UID:20271105000203-evz-ehcb@nationalleague.ch
-DESCRIPTION:National League\n\nHome: EV Zug\nAway: EHC Biel-Bienne
+DESCRIPTION:National League\n\nHome: EV Zug\nAway: EHC Biel-Bienne\nScore:
+  5-2
 LOCATION:OYM hall
 END:VEVENT
 BEGIN:VEVENT
