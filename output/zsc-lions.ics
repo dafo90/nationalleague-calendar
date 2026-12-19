@@ -275,12 +275,13 @@ DESCRIPTION:National League\n\nHome: Genève-Servette HC\nAway: ZSC Lions
 LOCATION:Les Vernets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ZSC Lions - SC Bern
+SUMMARY:ZSC Lions - SC Bern (2-3 OT)
 DTSTART;TZID=Europe/Zurich:20261218T194500
 DTEND;TZID=Europe/Zurich:20261218T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261219T055756Z
 UID:20271105000210-zsc-scb@nationalleague.ch
-DESCRIPTION:National League\n\nHome: ZSC Lions\nAway: SC Bern
+DESCRIPTION:National League\n\nHome: ZSC Lions\nAway: SC Bern\nScore: 2-3 
+ OT
 LOCATION:Swiss Life Arena
 END:VEVENT
 BEGIN:VEVENT

@@ -293,13 +293,13 @@ DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: SC Rapperswil-Jona
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SC Rapperswil-Jona Lakers - Genève-Servette HC
+SUMMARY:SC Rapperswil-Jona Lakers - Genève-Servette HC (2-1)
 DTSTART;TZID=Europe/Zurich:20261218T194500
 DTEND;TZID=Europe/Zurich:20261218T214500
-DTSTAMP:20260725T115340Z
+DTSTAMP:20261219T055756Z
 UID:20271105000207-scrj-gshc@nationalleague.ch
 DESCRIPTION:National League\n\nHome: SC Rapperswil-Jona Lakers\nAway: Gen
- ève-Servette HC
+ ève-Servette HC\nScore: 2-1
 LOCATION:St.Galler Kantonalbank Arena
 END:VEVENT
 BEGIN:VEVENT

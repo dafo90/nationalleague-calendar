@@ -299,12 +299,13 @@ DESCRIPTION:National League\n\nHome: HC Davos\nAway: SCL Tigers\nScore: 1-
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SCL Tigers - Lausanne HC
+SUMMARY:SCL Tigers - Lausanne HC (3-1)
 DTSTART;TZID=Europe/Zurich:20261218T194500
 DTEND;TZID=Europe/Zurich:20261218T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261219T055756Z
 UID:20271105000209-scl-lhc@nationalleague.ch
-DESCRIPTION:National League\n\nHome: SCL Tigers\nAway: Lausanne HC
+DESCRIPTION:National League\n\nHome: SCL Tigers\nAway: Lausanne HC\nScore:
+  3-1
 LOCATION:emmental versicherung arena
 END:VEVENT
 BEGIN:VEVENT
