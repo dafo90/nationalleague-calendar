@@ -303,13 +303,13 @@ DESCRIPTION:National League\n\nHome: SC Rapperswil-Jona Lakers\nAway: Gen
 LOCATION:St.Galler Kantonalbank Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Genève-Servette HC - Fribourg-Gottéron
+SUMMARY:Genève-Servette HC - Fribourg-Gottéron (2-1)
 DTSTART;TZID=Europe/Zurich:20261219T194500
 DTEND;TZID=Europe/Zurich:20261219T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261220T055657Z
 UID:20271105000214-gshc-fri@nationalleague.ch
 DESCRIPTION:National League\n\nHome: Genève-Servette HC\nAway: Fribourg-G
- ottéron
+ ottéron\nScore: 2-1
 LOCATION:Les Vernets
 END:VEVENT
 BEGIN:VEVENT

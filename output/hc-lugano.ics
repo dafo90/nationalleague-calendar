@@ -296,12 +296,13 @@ DESCRIPTION:National League\n\nHome: HC Lugano\nAway: EV Zug\nScore: 4-3
 LOCATION:Cornèr Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lausanne HC - HC Lugano
-DTSTART;TZID=Europe/Zurich:20261219T194500
-DTEND;TZID=Europe/Zurich:20261219T214500
-DTSTAMP:20260724T202404Z
+SUMMARY:Lausanne HC - HC Lugano (5-2)
+DTSTART;TZID=Europe/Zurich:20261219T195500
+DTEND;TZID=Europe/Zurich:20261219T215500
+DTSTAMP:20261220T055657Z
 UID:20271105000216-lhc-hcl@nationalleague.ch
-DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: HC Lugano
+DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: HC Lugano\nScore: 
+ 5-2
 LOCATION:Vaudoise Aréna
 END:VEVENT
 BEGIN:VEVENT

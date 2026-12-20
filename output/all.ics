@@ -2025,69 +2025,72 @@ DESCRIPTION:National League\n\nHome: ZSC Lions\nAway: SC Bern\nScore: 2-3
 LOCATION:Swiss Life Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HC Ambrì-Piotta - ZSC Lions
+SUMMARY:HC Ambrì-Piotta - ZSC Lions (6-5 OT)
 DTSTART;TZID=Europe/Zurich:20261219T194500
 DTEND;TZID=Europe/Zurich:20261219T214500
-DTSTAMP:20260725T115340Z
+DTSTAMP:20261220T055657Z
 UID:20271105000211-hcap-zsc@nationalleague.ch
-DESCRIPTION:National League\n\nHome: HC Ambrì-Piotta\nAway: ZSC Lions
+DESCRIPTION:National League\n\nHome: HC Ambrì-Piotta\nAway: ZSC Lions\nSc
+ ore: 6-5 OT
 LOCATION:Gottardo Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SC Bern - HC Ajoie
+SUMMARY:SC Bern - HC Ajoie (5-3)
 DTSTART;TZID=Europe/Zurich:20261219T194500
 DTEND;TZID=Europe/Zurich:20261219T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261220T055657Z
 UID:20271105000212-scb-hca@nationalleague.ch
-DESCRIPTION:National League\n\nHome: SC Bern\nAway: HC Ajoie
+DESCRIPTION:National League\n\nHome: SC Bern\nAway: HC Ajoie\nScore: 5-3
 LOCATION:PostFinance Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HC Davos - SC Rapperswil-Jona Lakers
+SUMMARY:HC Davos - SC Rapperswil-Jona Lakers (3-2 SO)
 DTSTART;TZID=Europe/Zurich:20261219T194500
 DTEND;TZID=Europe/Zurich:20261219T214500
-DTSTAMP:20260808T025519Z
+DTSTAMP:20261220T055657Z
 UID:20271105000213-hcd-scrj@nationalleague.ch
 DESCRIPTION:National League\n\nHome: HC Davos\nAway: SC Rapperswil-Jona La
- kers
+ kers\nScore: 3-2 SO
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Genève-Servette HC - Fribourg-Gottéron
+SUMMARY:Genève-Servette HC - Fribourg-Gottéron (2-1)
 DTSTART;TZID=Europe/Zurich:20261219T194500
 DTEND;TZID=Europe/Zurich:20261219T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261220T055657Z
 UID:20271105000214-gshc-fri@nationalleague.ch
 DESCRIPTION:National League\n\nHome: Genève-Servette HC\nAway: Fribourg-G
- ottéron
+ ottéron\nScore: 2-1
 LOCATION:Les Vernets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EHC Kloten - EHC Biel-Bienne
+SUMMARY:EHC Kloten - EHC Biel-Bienne (6-3)
 DTSTART;TZID=Europe/Zurich:20261219T194500
 DTEND;TZID=Europe/Zurich:20261219T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261220T055657Z
 UID:20271105000215-ehck-ehcb@nationalleague.ch
-DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: EHC Biel-Bienne
+DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: EHC Biel-Bienne\nSc
+ ore: 6-3
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lausanne HC - HC Lugano
+SUMMARY:EV Zug - SCL Tigers (4-2)
 DTSTART;TZID=Europe/Zurich:20261219T194500
 DTEND;TZID=Europe/Zurich:20261219T214500
-DTSTAMP:20260724T202404Z
-UID:20271105000216-lhc-hcl@nationalleague.ch
-DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: HC Lugano
-LOCATION:Vaudoise Aréna
+DTSTAMP:20261220T055657Z
+UID:20271105000217-evz-scl@nationalleague.ch
+DESCRIPTION:National League\n\nHome: EV Zug\nAway: SCL Tigers\nScore: 4-2
+LOCATION:OYM hall
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EV Zug - SCL Tigers
-DTSTART;TZID=Europe/Zurich:20261219T194500
-DTEND;TZID=Europe/Zurich:20261219T214500
-DTSTAMP:20260724T202404Z
-UID:20271105000217-evz-scl@nationalleague.ch
-DESCRIPTION:National League\n\nHome: EV Zug\nAway: SCL Tigers
-LOCATION:OYM hall
+SUMMARY:Lausanne HC - HC Lugano (5-2)
+DTSTART;TZID=Europe/Zurich:20261219T195500
+DTEND;TZID=Europe/Zurich:20261219T215500
+DTSTAMP:20261220T055657Z
+UID:20271105000216-lhc-hcl@nationalleague.ch
+DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: HC Lugano\nScore: 
+ 5-2
+LOCATION:Vaudoise Aréna
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fribourg-Gottéron - SCL Tigers
