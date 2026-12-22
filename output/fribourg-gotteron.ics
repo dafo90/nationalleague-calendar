@@ -293,12 +293,13 @@ DESCRIPTION:National League\n\nHome: Genève-Servette HC\nAway: Fribourg-G
 LOCATION:Les Vernets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fribourg-Gottéron - SCL Tigers
+SUMMARY:Fribourg-Gottéron - SCL Tigers (3-1)
 DTSTART;TZID=Europe/Zurich:20261221T194500
 DTEND;TZID=Europe/Zurich:20261221T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261222T072226Z
 UID:20271105000221-fri-scl@nationalleague.ch
 DESCRIPTION:National League\n\nHome: Fribourg-Gottéron\nAway: SCL Tigers
+ \nScore: 3-1
 LOCATION:BCF Arena
 END:VEVENT
 BEGIN:VEVENT
