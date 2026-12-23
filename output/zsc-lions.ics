@@ -295,12 +295,13 @@ DESCRIPTION:National League\n\nHome: HC Ambrì-Piotta\nAway: ZSC Lions\nSc
 LOCATION:Gottardo Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EHC Kloten - ZSC Lions
+SUMMARY:EHC Kloten - ZSC Lions (1-4)
 DTSTART;TZID=Europe/Zurich:20261222T194500
 DTEND;TZID=Europe/Zurich:20261222T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261223T065625Z
 UID:20271105000222-ehck-zsc@nationalleague.ch
-DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: ZSC Lions
+DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: ZSC Lions\nScore: 1
+ -4
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT

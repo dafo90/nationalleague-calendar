@@ -293,12 +293,13 @@ DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: EHC Biel-Bienne\nSc
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HC Davos - EHC Biel-Bienne
+SUMMARY:HC Davos - EHC Biel-Bienne (4-2)
 DTSTART;TZID=Europe/Zurich:20261222T194500
 DTEND;TZID=Europe/Zurich:20261222T214500
-DTSTAMP:20260804T192911Z
+DTSTAMP:20261223T065625Z
 UID:20271105000149-hcd-ehcb@nationalleague.ch
-DESCRIPTION:National League\n\nHome: HC Davos\nAway: EHC Biel-Bienne
+DESCRIPTION:National League\n\nHome: HC Davos\nAway: EHC Biel-Bienne\nScor
+ e: 4-2
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT

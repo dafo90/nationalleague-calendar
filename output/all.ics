@@ -2103,49 +2103,52 @@ DESCRIPTION:National League\n\nHome: Fribourg-Gottéron\nAway: SCL Tigers
 LOCATION:BCF Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HC Davos - EHC Biel-Bienne
+SUMMARY:HC Davos - EHC Biel-Bienne (4-2)
 DTSTART;TZID=Europe/Zurich:20261222T194500
 DTEND;TZID=Europe/Zurich:20261222T214500
-DTSTAMP:20260804T192911Z
+DTSTAMP:20261223T065625Z
 UID:20271105000149-hcd-ehcb@nationalleague.ch
-DESCRIPTION:National League\n\nHome: HC Davos\nAway: EHC Biel-Bienne
+DESCRIPTION:National League\n\nHome: HC Davos\nAway: EHC Biel-Bienne\nScor
+ e: 4-2
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HC Ajoie - SC Rapperswil-Jona Lakers
+SUMMARY:HC Ajoie - SC Rapperswil-Jona Lakers (5-4 SO)
 DTSTART;TZID=Europe/Zurich:20261222T194500
 DTEND;TZID=Europe/Zurich:20261222T214500
-DTSTAMP:20260725T115340Z
+DTSTAMP:20261223T065625Z
 UID:20271105000218-hca-scrj@nationalleague.ch
 DESCRIPTION:National League\n\nHome: HC Ajoie\nAway: SC Rapperswil-Jona La
- kers
+ kers\nScore: 5-4 SO
 LOCATION:Raiffeisen Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EHC Kloten - ZSC Lions
+SUMMARY:EHC Kloten - ZSC Lions (1-4)
 DTSTART;TZID=Europe/Zurich:20261222T194500
 DTEND;TZID=Europe/Zurich:20261222T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261223T065625Z
 UID:20271105000222-ehck-zsc@nationalleague.ch
-DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: ZSC Lions
+DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: ZSC Lions\nScore: 1
+ -4
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HC Lugano - HC Ambrì-Piotta
+SUMMARY:HC Lugano - HC Ambrì-Piotta (3-4 SO)
 DTSTART;TZID=Europe/Zurich:20261222T194500
 DTEND;TZID=Europe/Zurich:20261222T214500
-DTSTAMP:20260725T115340Z
+DTSTAMP:20261223T065625Z
 UID:20271105000223-hcl-hcap@nationalleague.ch
-DESCRIPTION:National League\n\nHome: HC Lugano\nAway: HC Ambrì-Piotta
+DESCRIPTION:National League\n\nHome: HC Lugano\nAway: HC Ambrì-Piotta\nSc
+ ore: 3-4 SO
 LOCATION:Cornèr Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EV Zug - SC Bern
+SUMMARY:EV Zug - SC Bern (5-1)
 DTSTART;TZID=Europe/Zurich:20261222T194500
 DTEND;TZID=Europe/Zurich:20261222T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261223T065625Z
 UID:20271105000224-evz-scb@nationalleague.ch
-DESCRIPTION:National League\n\nHome: EV Zug\nAway: SC Bern
+DESCRIPTION:National League\n\nHome: EV Zug\nAway: SC Bern\nScore: 5-1
 LOCATION:OYM hall
 END:VEVENT
 BEGIN:VEVENT
