@@ -316,12 +316,13 @@ DESCRIPTION:National League\n\nHome: HC Lugano\nAway: HC Ambrì-Piotta\nSc
 LOCATION:Cornèr Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SCL Tigers - HC Lugano
+SUMMARY:SCL Tigers - HC Lugano (4-3 OT)
 DTSTART;TZID=Europe/Zurich:20261223T194500
 DTEND;TZID=Europe/Zurich:20261223T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261224T070750Z
 UID:20271105000230-scl-hcl@nationalleague.ch
-DESCRIPTION:National League\n\nHome: SCL Tigers\nAway: HC Lugano
+DESCRIPTION:National League\n\nHome: SCL Tigers\nAway: HC Lugano\nScore: 4
+ -3 OT
 LOCATION:emmental versicherung arena
 END:VEVENT
 BEGIN:VEVENT

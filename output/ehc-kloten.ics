@@ -319,12 +319,13 @@ DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: ZSC Lions\nScore: 1
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Genève-Servette HC - EHC Kloten
+SUMMARY:Genève-Servette HC - EHC Kloten (2-1 SO)
 DTSTART;TZID=Europe/Zurich:20261223T194500
 DTEND;TZID=Europe/Zurich:20261223T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261224T070750Z
 UID:20271105000227-gshc-ehck@nationalleague.ch
 DESCRIPTION:National League\n\nHome: Genève-Servette HC\nAway: EHC Kloten
+ \nScore: 2-1 SO
 LOCATION:Les Vernets
 END:VEVENT
 BEGIN:VEVENT

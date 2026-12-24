@@ -311,12 +311,13 @@ DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: HC Lugano\nScore:
 LOCATION:Vaudoise Aréna
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lausanne HC - HC Ajoie
+SUMMARY:Lausanne HC - HC Ajoie (0-5)
 DTSTART;TZID=Europe/Zurich:20261223T194500
 DTEND;TZID=Europe/Zurich:20261223T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261224T070750Z
 UID:20271105000229-lhc-hca@nationalleague.ch
-DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: HC Ajoie
+DESCRIPTION:National League\n\nHome: Lausanne HC\nAway: HC Ajoie\nScore: 0
+ -5
 LOCATION:Vaudoise Aréna
 END:VEVENT
 BEGIN:VEVENT

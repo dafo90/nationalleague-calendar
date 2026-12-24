@@ -305,12 +305,13 @@ DESCRIPTION:National League\n\nHome: EHC Kloten\nAway: ZSC Lions\nScore: 1
 LOCATION:SWISS Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ZSC Lions - EHC Biel-Bienne
+SUMMARY:ZSC Lions - EHC Biel-Bienne (3-4 OT)
 DTSTART;TZID=Europe/Zurich:20261223T194500
 DTEND;TZID=Europe/Zurich:20261223T214500
-DTSTAMP:20260724T202404Z
+DTSTAMP:20261224T070750Z
 UID:20271105000231-zsc-ehcb@nationalleague.ch
-DESCRIPTION:National League\n\nHome: ZSC Lions\nAway: EHC Biel-Bienne
+DESCRIPTION:National League\n\nHome: ZSC Lions\nAway: EHC Biel-Bienne\nSco
+ re: 3-4 OT
 LOCATION:Swiss Life Arena
 END:VEVENT
 BEGIN:VEVENT
